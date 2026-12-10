@@ -4,8 +4,8 @@ idiomatic_version_file_enable_tools = ["rust"]
 
 [tools]
 # Base layer: runs everywhere, OS-neutral via aqua/mise registry.
-"aqua:nushell/nushell" = "0.115.0"   # the language we author scripts in
-node              = "24.19.0"           # JS frontends
+"github:nushell/nushell" = "latest"   # the language we author scripts in
+node              = "latest"           # JS frontends
 java              = "17.0.2"            # Android (gradle), inert elsewhere
 "cargo-binstall"  = "1.19.1"        # prebuilt-binary accelerator for cargo
 
@@ -54,7 +54,6 @@ description = "Verify iOS prereqs only (Xcode, CocoaPods, Rust iOS targets; macO
 run = "nu scripts/tauri/doctor-ios.nu"
 
 # ── Android — install + verify, then per-project lifecycle ───────────────
-# Copied from joeblew999/.github mise-tasks/mobile/ (CC0 self-fork).
 
 [tasks."tauri:android:setup"]
 description = "Install + verify Android toolchain: Java 17, ANDROID_HOME, NDK 27, Rust targets"
