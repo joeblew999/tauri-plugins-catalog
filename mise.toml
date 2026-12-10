@@ -6,7 +6,7 @@ idiomatic_version_file_enable_tools = ["rust"]
 # Base layer: runs everywhere, OS-neutral via aqua/mise registry.
 "github:nushell/nushell" = "latest"   # the language we author scripts in
 node              = "latest"           # JS frontends
-java              = "latest"            # Android (gradle), inert elsewhere
+java              = "17"            # Android (gradle), inert elsewhere
 "cargo-binstall"  = "latest"        # prebuilt-binary accelerator for cargo
 
 [tasks."plugins:validate"]
