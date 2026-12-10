@@ -57,7 +57,7 @@ run = "nu scripts/tauri/doctor-ios.nu"
 
 [tasks."tauri:android:setup"]
 description = "Install + verify Android toolchain: Java 17, ANDROID_HOME, NDK 27, Rust targets"
-tools = { java = "temurin-17.0.18+8" }
+tools = { java = "17" }
 run = "nu scripts/tauri/android-setup.nu"
 
 [tasks."tauri:android:init"]
